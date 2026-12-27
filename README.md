@@ -9,9 +9,9 @@ I am finishing an MSc in Mechanical Engineering at Universidad Industrial de San
 | Project | What it does | Tools |
 |---|---|---|
 | Airfoil noise optimization | Predicts trailing-edge noise and optimizes the airfoil shape under aerodynamic and geometric constraints. Builds on noise-prediction code from the University of Twente. | MATLAB, XFOIL |
-| [Blade noise optimization](https://github.com/Kijoselo/Codes-for-students) *(in progress)* | Extends the approach from one airfoil to a complete blade. The OpenFAST and noise-spectrum steps are still templates. | Python, XFOIL |
-| [Airfoil parameterization](https://github.com/Kijoselo/opt_air) | Calculates shape parameters for a NACA 2412 airfoil and generates new profiles from them. | Python, SymPy, SciPy |
-| [2D truss dynamics](https://github.com/Kijoselo/Modelado_tarea) *(coursework)* | Finite element model with modal analysis and dynamic simulation. | Python, CALFEM |
+| [Blade noise optimization](https://github.com/Kijoselo/blade-noise-optimization) *(in progress)* | Will optimize the airfoils of a complete blade for lower noise. The XFOIL and optimization steps work; the noise calculation is not written yet. | Python, XFOIL |
+| [Airfoil shape optimization](https://github.com/Kijoselo/airfoil-shape-optimization) | Describes NACA 2412 and NACA 0015 airfoils with PARSEC parameters and searches for a higher lift-to-drag ratio with parameter sweeps and dual annealing. | Python, SciPy, XFOIL |
+| [2D frame dynamics](https://github.com/Kijoselo/truss-dynamics-fem) *(coursework)* | Finite element model with modal analysis, dynamic simulation and damage estimation from synthetic data. | Python, CALFEM |
 
 ## Tools
 
