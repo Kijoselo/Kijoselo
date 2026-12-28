@@ -8,6 +8,7 @@ I am finishing an MSc in Mechanical Engineering at Universidad Industrial de San
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Airfoil optimizer](https://github.com/Kijoselo/airfoil-optimizer) | Changes an airfoil's shape to reduce drag at several lift coefficients. XFOIL predicts 4–11% less drag than the NACA 2412 from lift 0.2 to 0.8, with 6% lower maximum lift. Tested on Windows and Linux. | Python, SciPy, XFOIL |
 | Airfoil noise optimization | Predicts trailing-edge noise and optimizes the airfoil shape under aerodynamic and geometric constraints. Builds on noise-prediction code from the University of Twente. | MATLAB, XFOIL |
 | [Blade noise optimization](https://github.com/Kijoselo/blade-noise-optimization) *(in progress)* | Will optimize the airfoils of a complete blade for lower noise. The XFOIL and optimization steps work; the noise calculation is not written yet. | Python, XFOIL |
 | [Airfoil shape optimization](https://github.com/Kijoselo/airfoil-shape-optimization) | Describes NACA 2412 and NACA 0015 airfoils with PARSEC parameters and searches for a higher lift-to-drag ratio with parameter sweeps and dual annealing. | Python, SciPy, XFOIL |
